@@ -15,9 +15,12 @@
 
   <main class="container doc">
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: 4 September 2026</p>
+    <p class="updated">Last updated: 13 December 2026</p>
 
     <p>Tina helps you track what you have at home. This policy explains what we store and why.</p>
+
+    <h2>Who we are</h2>
+    <p>Tina is run by Federico Cipriani, an individual, who is responsible for your data (the "controller"). Postal address: [POSTAL ADDRESS: owner to choose before publishing]. Contact: <a href="mailto:support@tinapantry.app">support@tinapantry.app</a></p>
 
     <h2>What we store</h2>
     <ul>
@@ -26,13 +29,29 @@
       <li>Invite codes you generate, until they expire or you revoke them.</li>
       <li>Barcodes you scan and the names you give them, shared with the other members of your household.</li>
     </ul>
-    <p>We do not collect analytics from third parties, we do not track you across other apps, and we never sell your data.</p>
+    <p>We do not track you across other apps, we show no ads, and we never sell your data.</p>
+
+    <h2>Usage data</h2>
+    <p>Tina records which actions you take in the app (for example adding an item, ticking something off the shopping list, scanning a barcode or joining a household) and which screens you open. It also records when the app is installed, updated, opened and closed, with the app version, device model, iOS version and language.</p>
+    <p>This data is linked to your account's random ID, never to your email or name. It never includes the names of your items, products or spaces, or anything else you type. IP addresses are discarded and no location is recorded.</p>
+    <p>We use it to understand how Tina is used and to make it better.</p>
+    <p>Tina keeps its own record of these events with your account (stored on Supabase) and also sends them to PostHog. If you are not signed in, Tina only sends app opened, closed, installed and updated events, without any account ID.</p>
+
+    <h2>PostHog</h2>
+    <p>PostHog Inc. processes this data on our behalf under a data processing agreement. It is stored in PostHog's EU cloud (Frankfurt, Germany). PostHog may also process it in the United States, under the EU-US Data Privacy Framework and the EU standard contractual clauses.</p>
+    <p>There are no session recordings and no surveys, and nothing is read from your screen.</p>
+
+    <h2>Your choice about usage data</h2>
+    <p>"Share usage data" is on by default. To turn it off, open Settings, then Privacy. Turning it off stops it at once, both what goes to PostHog and Tina's own record. The choice belongs to your account, so it applies on all your devices.</p>
+
+    <h2>Legal basis</h2>
+    <p>We need your account and household data to provide the app you asked for (performance of a contract). We use usage data because of our legitimate interest in understanding and improving Tina. You can object to this at any time by turning off "Share usage data".</p>
 
     <h2>Who can see your data</h2>
     <p>Only members of a household can read or change that household's spaces and items. This is enforced by the database itself, not just by the app.</p>
 
     <h2>Scanning barcodes</h2>
-    <p>When you scan a barcode, the number is sent to <a href="https://openfoodfacts.org">Open Food Facts</a>, a free public product database, to look up the product name. Only the barcode digits and your app language are sent, never your email, your account, or anything about your household. If a code is not recognised, the name you give it is saved to your household so the app knows it next time.</p>
+    <p>When you scan a barcode, the number is sent to Open Food Facts (<a href="https://openfoodfacts.org">openfoodfacts.org</a>), a free public product database, to look up the product name. Only the barcode digits and your app language are sent, never your email, your account, or anything about your household. If a code is not recognised, the name you give it is saved to your household so the app knows it next time.</p>
     <p>The camera is used only while the scanner is open. Images are processed on your device and are never stored or sent anywhere.</p>
 
     <h2>Where it lives</h2>
@@ -41,9 +60,10 @@
 
     <h2>Deleting your data</h2>
     <p>You can delete your account at any time from Settings. When you do, we remove your account and your memberships. Households where you were the last member are deleted along with everything in them; households with other members carry on without you, and ownership passes to the longest-standing member.</p>
+    <p>Deleting your account also deletes your usage data: Tina's own record at once, and we ask PostHog to delete your profile and events automatically, which completes within one month.</p>
 
     <h2>Your rights</h2>
-    <p>If you are in the EU or UK, the GDPR gives you the right to access, correct, export or erase your data. Account deletion in the app covers erasure. For anything else, contact us.</p>
+    <p>If you are in the EU or UK, the GDPR gives you the right to access, correct, export or erase your data, and to object to how we use it. Account deletion in the app covers erasure, and the "Share usage data" switch covers objection to usage data. For anything else, contact us. You also have the right to lodge a complaint with a data protection authority, in particular where you live or work.</p>
 
     <h2>Contact</h2>
     <p>Questions about this policy: <a href="mailto:support@tinapantry.app">support@tinapantry.app</a></p>
