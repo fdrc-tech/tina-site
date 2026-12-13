@@ -33,9 +33,9 @@
 
     <h2>Usage data</h2>
     <p>Tina records which actions you take in the app (for example adding an item, ticking something off the shopping list, scanning a barcode or joining a household) and which screens you open. It also records when the app is installed, updated, opened and closed, with the app version, device model, iOS version and language.</p>
-    <p>This data is linked to your account's random ID, never to your email or name. It never includes the names of your items, products or spaces, or anything else you type. IP addresses are discarded and no location is recorded.</p>
+    <p>PostHog knows you only by your account's random ID, never by your email or name. The data never includes the names of your items, products or spaces, or anything else you type. PostHog discards IP addresses and no location is recorded.</p>
     <p>We use it to understand how Tina is used and to make it better.</p>
-    <p>Tina keeps its own record of these events with your account (stored on Supabase) and also sends them to PostHog. If you are not signed in, Tina only sends app opened, closed, installed and updated events, without any account ID.</p>
+    <p>Tina keeps its own record of these actions with your account (stored on Supabase) and also sends them to PostHog. If you are not signed in, Tina only sends app opened, closed, installed and updated events, under a random ID for this installation; when you sign in, they join your account's record.</p>
 
     <h2>PostHog</h2>
     <p>PostHog Inc. processes this data on our behalf under a data processing agreement. It is stored in PostHog's EU cloud (Frankfurt, Germany). PostHog may also process it in the United States, under the EU-US Data Privacy Framework and the EU standard contractual clauses.</p>
@@ -60,7 +60,7 @@
 
     <h2>Deleting your data</h2>
     <p>You can delete your account at any time from Settings. When you do, we remove your account and your memberships. Households where you were the last member are deleted along with everything in them; households with other members carry on without you, and ownership passes to the longest-standing member.</p>
-    <p>Deleting your account also deletes your usage data: Tina's own record at once, and we ask PostHog to delete your profile and events automatically, which completes within one month.</p>
+    <p>We keep usage data while your account exists. Deleting your account also deletes it: Tina's own record at once, and we ask PostHog to delete your profile and events automatically, which completes within one month.</p>
 
     <h2>Your rights</h2>
     <p>If you are in the EU or UK, the GDPR gives you the right to access, correct, export or erase your data, and to object to how we use it. Account deletion in the app covers erasure, and the "Share usage data" switch covers objection to usage data. For anything else, contact us. You also have the right to lodge a complaint with a data protection authority, in particular where you live or work.</p>
